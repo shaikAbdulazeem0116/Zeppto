@@ -1,0 +1,5 @@
+forecast_week_no,forecast_night_orders,prediction_interval_lower,prediction_interval_upper,method
+9,3435.6428571428582,3161.724940852186,3709.5607734335304,OLS linear trend over 8 complete launch weeks; prediction intervals; directional only.
+10,3384.0357142857156,3090.5280785205887,3677.5433500508425,OLS linear trend over 8 complete launch weeks; prediction intervals; directional only.
+11,3332.428571428573,3017.015221810445,3647.841921046701,OLS linear trend over 8 complete launch weeks; prediction intervals; directional only.
+12,3280.8214285714303,2941.6347963765534,3620.008060766307,OLS linear trend over 8 complete launch weeks; prediction intervals; directional only.

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+
+# The source archive and row-level inputs are public-downloadable but not committed.
+data/raw/
+
+# Keep aggregate dashboard facts, but never publish ID-bearing cleaned orders.
+data/processed/*.parquet
+!data/processed/dashboard_facts.parquet

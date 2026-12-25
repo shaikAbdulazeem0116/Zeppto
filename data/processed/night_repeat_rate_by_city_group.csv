@@ -1,0 +1,9 @@
+city,experiment_group,night_customers,repeat_customers,repeat_rate_pct
+Bengaluru,control,1541,1279,82.99805321219986
+Bengaluru,free_delivery,1548,1376,88.88888888888889
+Gurugram,control,780,653,83.71794871794872
+Gurugram,free_delivery,803,706,87.92029887920299
+Hyderabad,control,787,645,81.95679796696315
+Hyderabad,free_delivery,773,676,87.45148771021992
+Mumbai,control,1318,1108,84.06676783004552
+Mumbai,free_delivery,1418,1244,87.72919605077574

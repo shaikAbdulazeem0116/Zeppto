@@ -1,0 +1,9 @@
+issue,rows_affected,before_rows,after_rows,fix
+Duplicate order IDs / mirror rows,3702,340249,336547,"Keep one row per order_id after normalizing; prefer app source over legacy_pos mirror, stable first row for ties."
+Literal exact duplicate rows (subset of duplicate order IDs),1133,340249,339116,Removed by order_id deduplication; count is reported separately and is not added again to duplicate total.
+Test orders,900,336547,335647,Drop is_test=true rows after deduplication; 917 raw test rows included 17 duplicates.
+City spelling/case/whitespace variants,102359,13,4,"Trim and case-fold city names; map BLR/Bangalore to Bengaluru, Bombay to Mumbai, Gurgaon to Gurugram, and Hyd to Hyderabad."
+UTC and IST mixed timestamps,102224,340249,0,Convert Z-suffixed UTC timestamps to Asia/Kolkata; interpret naive timestamps as already IST. Night classification follows converted IST hour 00–03.
+Refunds as negative rows,10005,335647,335647,"Retain as separate rows, strip the -R suffix to link the original order, and sum absolute negative GMV into refunded_gmv; do not count refund rows as orders."
+Non-delivered statuses excluded from order metrics,18666,335647,316981,Use DELIVERED rows only for order counts and per-order metrics; refunds stay in the refund ledger and cancelled rows are excluded.
+Invalid timestamps,0,340249,340249,No invalid timestamps found after mixed-format parse.

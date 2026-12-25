@@ -1,0 +1,8 @@
+{
+  "full_weeks_modeled": 8,
+  "treatment_effect_slope_orders_per_user_per_week": -0.0033746596603889648,
+  "slope_ci95_lower": -0.004253906996018278,
+  "slope_ci95_upper": -0.0024954123247596513,
+  "slope_p_value": 5.370434547455338e-14,
+  "method": "OLS on assigned-user x full-week panel; week fixed effects; treatment-by-week linear interaction; customer-clustered standard errors."
+}
