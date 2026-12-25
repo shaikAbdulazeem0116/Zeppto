@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Zippto Night Owl — night-shift economics and experiment
 
 A reproducible analysis of Zippto's 00:00–04:00 IST delivery launch and randomized free-delivery offer. The analysis uses the supplied v1.1 challenge dataset, cleans mixed-source order records, measures fully loaded contribution margin, and evaluates the treatment at the assigned-user level.
@@ -68,3 +69,6 @@ The final date contributes only one partial day and is excluded from novelty mod
 ## Data availability and publication
 
 The source archive is downloaded from the challenge URL by `scripts/download_data.py`. Raw input files and identifier-bearing cleaned event-level Parquet files are git-ignored. Only identifier-free dashboard facts and aggregate report outputs are intended for publication. To host the dashboard, push this repository to GitHub and deploy `app.py` through Streamlit Community Cloud.
+=======
+# Zeppto
+>>>>>>> 595e9410982cb0ab0d1e3914739ce31c016e5e66
