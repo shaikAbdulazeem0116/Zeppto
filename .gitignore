@@ -3,6 +3,7 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .streamlit/secrets.toml
+pytest_results.txt
 
 # The source archive and row-level inputs are public-downloadable but not committed.
 data/raw/
